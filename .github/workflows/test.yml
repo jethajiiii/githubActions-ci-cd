@@ -1,0 +1,13 @@
+name: Test GitHub Actions
+
+on: [push]
+
+jobs:
+  test-connection:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+
+      - name: Print verification message
+        run: echo "🚀 GitHub Actions is working perfectly!"
